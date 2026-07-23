@@ -1,0 +1,203 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    background:linear-gradient(135deg,#1a5f3f,#2d8659,#0f4c2a);
+    color:white;
+    text-align:center;
+    overflow-x:hidden;
+}
+
+/* Title */
+.title{
+    margin:30px 0;
+    font-size:45px;
+    letter-spacing:5px;
+    font-weight:bold;
+    animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+    from{
+        text-shadow:0 0 10px #3b82f6;
+    }
+    to{
+        text-shadow:0 0 25px #60a5fa;
+    }
+}
+
+.container{
+    position:relative;
+    padding:20px;
+}
+
+/* Big Background Text */
+.bg-text{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    font-size:120px;
+    font-weight:900;
+    color:rgba(255,255,255,.04);
+    white-space:nowrap;
+    user-select:none;
+    z-index:0;
+}
+
+/* Grid */
+.grid{
+    position:relative;
+    z-index:2;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:18px;
+    max-width:min(100%,460px);
+    width:100%;
+    margin:auto;
+}
+
+/* Icons */
+.icon{
+    text-decoration:none;
+    color:white;
+    padding:18px;
+    border-radius:18px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    font-size:16px;
+    backdrop-filter:blur(10px);
+    box-shadow:0 10px 25px rgba(0,0,0,.35);
+    transition:.35s;
+    animation:float 3s ease-in-out infinite;
+    position:relative;
+}
+
+.icon:hover{
+    transform:translateY(-10px) scale(1.03);
+}
+
+.icon i{
+    font-size:32px;
+}
+
+/* Floating Animation */
+@keyframes float{
+    0%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-8px);
+    }
+    100%{
+        transform:translateY(0);
+    }
+}
+
+/* Colors */
+
+.snapchat{
+    background:#FFFC00;
+    color:black;
+}
+
+.instagram{
+    background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af);
+}
+
+.facebook{
+    background:#1877f2;
+}
+
+.tiktok{
+    background:#000;
+}
+
+.whatsapp{
+    background:#25D366;
+}
+
+.viber{
+    background:#7360F2;
+}
+
+.phone{
+    background:#374151;
+    cursor:pointer;
+}
+
+.maps{
+    background:#34A853;
+}
+
+/* Phone Numbers */
+
+.sims{
+    display:none;
+    position:absolute;
+    bottom:110%;
+    left:50%;
+    transform:translateX(-50%);
+    width:220px;
+    background:white;
+    border-radius:12px;
+    padding:12px;
+    box-shadow:0 10px 20px rgba(0,0,0,.3);
+    z-index:5;
+}
+
+.sims a{
+    display:block;
+    color:#111;
+    text-decoration:none;
+    padding:8px;
+    font-weight:bold;
+}
+
+.sims a:hover{
+    color:#2563eb;
+}
+
+/* Footer */
+
+.footer{
+    margin:40px 0;
+    color:#bbb;
+    letter-spacing:3px;
+}
+
+/* Mobile */
+
+@media(max-width:500px){
+
+.grid{
+    grid-template-columns:1fr;
+    gap:14px;
+}
+
+.icon{
+    padding:14px;
+    gap:6px;
+    font-size:15px;
+}
+
+.icon i{
+    font-size:28px;
+}
+
+.title{
+    font-size:35px;
+}
+
+.bg-text{
+    font-size:70px;
+}
+
+}
